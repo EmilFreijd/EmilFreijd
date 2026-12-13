@@ -23,7 +23,9 @@ export const ui = {
 
     // Hero
     'hero.title':         'IT Object Leader at Saab',
-    'hero.subtitle':      'I work across IT governance, architecture and delivery. My focus is making ownership clear and helping teams operate and improve complex systems over time.',
+    'hero.subtitle':      'I love a hard problem and the first sketch of a solution. As an IT leader, I also want to know who’ll be looking after it three years from now.',
+    'hero.lab':           'How I ran the Design Lab',
+    'hero.roadmap':       'Try my visual roadmap',
     'hero.cta.primary':   'Explore my work',
     'hero.cta.secondary': 'Get in touch',
 
@@ -193,7 +195,9 @@ export const ui = {
 
     // Hero
     'hero.title':         'IT Object Leader på Saab',
-    'hero.subtitle':      'Jag arbetar med IT-styrning, arkitektur och leverans. Mitt fokus är att göra ansvaret tydligt och hjälpa team att förvalta och vidareutveckla komplexa system över tid.',
+    'hero.subtitle':      'Jag gillar svåra problem och den första skissen på en lösning. Som IT-ledare vill jag också veta vem som tar hand om den om tre år.',
+    'hero.lab':           'Så ledde jag Design Labbet',
+    'hero.roadmap':       'Prova min visuella roadmap',
     'hero.cta.primary':   'Se arbeten och texter',
     'hero.cta.secondary': 'Kontakta mig',
 

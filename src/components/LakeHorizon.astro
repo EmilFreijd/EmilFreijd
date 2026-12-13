@@ -1,0 +1,57 @@
+<!-- A view north across Vättern. Stretch the shoreline, keep the sun and boat to scale. -->
+<div class="lake" aria-hidden="true">
+  <div class="sun"></div>
+  <svg class="shore" viewBox="0 0 1440 160" preserveAspectRatio="none">
+    <path opacity=".23" d="M0 25 Q95 22 165 51 T350 74 T520 92 L730 100 H0Z M1440 7 Q1350 22 1290 43 T1140 69 T975 88 L780 100 H1440Z"/>
+    <path opacity=".46" d="M0 43 C80 70 115 49 213 77 S371 82 474 100 H0Z M1440 42 C1340 39 1345 74 1190 82 Q1112 86 1040 100 H1440Z"/>
+    <path fill="var(--surface)" d="M0 69 Q50 62 128 81 T340 100 H0Z M1440 65 Q1398 63 1345 80 T1135 100 H1440Z"/>
+    <path stroke="currentColor" opacity=".55" d="M0 100H1440"/>
+    <path stroke="currentColor" opacity=".35" d="M52 108h142m25 0h46m-166 7h207m40 -10h98m-58 17h57m749 -8h125m-27 -6h131m-407 13h68m24 -14h72"/>
+  </svg>
+  <svg class="reflection" viewBox="0 0 160 60" fill="none" stroke="currentColor" stroke-linecap="round">
+    <path d="M4 3h152M28 7h78m6 0h22M39 12h83M50 18h15m6 0h40M57 25h41M66 33h28M74 43h10"/>
+  </svg>
+  <svg class="sail" viewBox="0 0 54 68">
+    <path d="M4 53h46l-8 6H12zM29 4v45H8Q24 29 29 4"/>
+    <path opacity=".65" d="M32 14v35h15z"/>
+    <path opacity=".4" stroke="currentColor" d="M0 62h40m-23 4h12"/>
+  </svg>
+</div>
+
+<style>
+  .lake {
+    position: relative;
+    height: clamp(6rem, 12vw, 12rem);
+    color: var(--accent-2);
+    background: linear-gradient(transparent 62.5%, var(--surface)),
+                radial-gradient(ellipse 42% 65% at 50% 63%, #ffad7838, transparent);
+    overflow: hidden;
+    pointer-events: none;
+  }
+  .shore { position: absolute; inset: 0; width: 100%; height: 100%; fill: currentColor; }
+  .sun {
+    position: absolute;
+    bottom: 37.5%;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 40%;
+    aspect-ratio: 2;
+    border-radius: 100% 100% 0 0 / 200% 200% 0 0;
+    background: linear-gradient(#ffe5af, #ff917a);
+    box-shadow: 0 0 50px #ffa76855;
+  }
+  .reflection {
+    position: absolute;
+    height: 37.5%;
+    top: 62.5%;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #ff9a70;
+    opacity: .8;
+  }
+  .sail { position: absolute; height: 42%; bottom: 29%; left: 69%; fill: var(--text); color: var(--text); }
+  @media (prefers-reduced-motion: no-preference) {
+    .sail { animation: arrive 3.5s ease-out; }
+    @keyframes arrive { from { transform: translateX(24%); } }
+  }
+</style>
