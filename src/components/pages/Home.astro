@@ -1,4 +1,5 @@
 ---
+import LakeHorizon from '@/components/LakeHorizon.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { useTranslations, getPath, localizeStream, type Lang } from '@/i18n/utils';
 import { LINKEDIN_URL } from '@/consts';
@@ -20,11 +21,6 @@ const work = localizeStream(allStream, lang)
 
   <!-- HERO -->
   <section id="hero">
-    <div class="hero-bg">
-      <div class="hero-grid"></div>
-      <div class="hero-glow glow-1"></div>
-      <div class="hero-glow glow-2"></div>
-    </div>
     <div class="hero-content">
       <h1><span class="hero-name">Emil Freijd</span></h1>
       <p class="hero-title">{t('hero.title')}</p>
@@ -33,7 +29,12 @@ const work = localizeStream(allStream, lang)
         <a href={getPath(lang, 'stream')} class="btn btn-primary">{t('hero.cta.primary')}</a>
         <a href={getPath(lang, 'contact')} class="btn btn-ghost">{t('hero.cta.secondary')}</a>
       </div>
+      <div class="hero-examples">
+        <a href={getPath(lang, 'stream/design-thinking-lab')}>{t('hero.lab')} <span aria-hidden="true">→</span></a>
+        <a href={getPath(lang, 'stream/visual-roadmap')}>{t('hero.roadmap')} <span aria-hidden="true">→</span></a>
+      </div>
     </div>
+    <LakeHorizon />
   </section>
 
   <!-- WORK TEASERS -->
@@ -187,31 +188,42 @@ const work = localizeStream(allStream, lang)
 <style>
   /* Hero */
   #hero {
-    position: relative; min-height: min(90vh, 50rem); min-height: min(90svh, 50rem);
-    display: flex; align-items: center; justify-content: center;
-    padding: 7rem var(--space-8) var(--space-16); overflow: hidden;
+    padding: clamp(6.5rem, 14vh, 9rem) 0 0;
+    background: radial-gradient(ellipse at 50% 100%, var(--accent-glow), transparent 70%);
+    text-align: center;
   }
-  .hero-bg { position: absolute; inset: 0; pointer-events: none; }
-  .hero-grid {
-    position: absolute; inset: 0;
-    background-image:
-      linear-gradient(var(--hero-grid) 1px, transparent 1px),
-      linear-gradient(90deg, var(--hero-grid) 1px, transparent 1px);
-    background-size: 60px 60px;
-    mask-image: radial-gradient(ellipse 80% 80% at 50% 50%, black 30%, transparent 100%);
-  }
-  .hero-glow { position: absolute; border-radius: 50%; filter: blur(90px); }
-  .glow-1 { width:600px;height:600px;background:radial-gradient(circle,var(--accent) 0%,transparent 70%);top:-150px;left:-100px;opacity:.35; }
-  .glow-2 { width:500px;height:500px;background:radial-gradient(circle,#a78bfa 0%,transparent 70%);bottom:-100px;right:-80px;opacity:.2; }
-  .hero-content { position: relative; z-index: 1; max-width: 800px; text-align: center; }
+  .hero-content { padding: 0 clamp(1rem, 4vw, 2rem); }
   .hero-name {
-    display:block;font-size:clamp(3rem,8vw,6rem);font-weight:800;letter-spacing:-.03em;line-height:1.05;
+    display:block;font-size:clamp(2.6rem,8vw,6rem);font-weight:800;letter-spacing:-.03em;line-height:1.05;
     background: var(--gradient-text);
     -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
     margin-bottom:var(--space-2);
   }
   .hero-title { font-size:clamp(1.1rem,2.5vw,1.4rem);font-weight:500;color:var(--text-dim);margin-bottom:var(--space-6);letter-spacing:.02em; }
-  .hero-sub   { font-size:clamp(1rem,1.8vw,1.15rem);color:var(--text-muted);line-height:1.7;max-width:580px;margin:0 auto var(--space-10); }
+  .hero-sub {
+    font-size: clamp(1rem, 1.8vw, 1.2rem);
+    color: var(--text);
+    line-height: 1.6;
+    max-width: 53ch;
+    margin: 0 auto var(--space-8);
+    text-wrap: balance;
+  }
+  .hero-cta .btn-primary { background: #6045ce; }
+  .hero-examples {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0 var(--space-8);
+    margin-top: var(--space-5);
+  }
+  .hero-examples a {
+    padding: var(--space-2) 0;
+    color: var(--accent-text);
+    font-size: .925rem;
+    font-weight: 600;
+    text-underline-offset: .25em;
+  }
+  .hero-examples a:hover, .hero-examples a:focus-visible { text-decoration: underline; }
   .hero-cta   { display:flex;gap:var(--space-4);justify-content:center;flex-wrap:wrap; }
   /* About teaser */
   .about-section { background: var(--bg); }
@@ -247,7 +259,7 @@ const work = localizeStream(allStream, lang)
   .expertise-list li::before { content:'→';position:absolute;left:0;color:var(--accent);font-size:.75rem; }
 
   /* Work */
-  .work-section { background: var(--surface); }
+  .work-section { background: var(--surface); padding-top: var(--space-12); }
   .work-section h2 { margin-bottom: var(--space-2); }
   .work-grid { display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%, 320px), 1fr));gap:var(--space-6); }
   .work-card { display:flex;flex-direction:column;background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius);padding:var(--space-8);transition:all var(--transition); }
@@ -280,6 +292,8 @@ const work = localizeStream(allStream, lang)
     .cta-actions    { justify-content:center; }
   }
   @media (max-width: 600px) {
-    .hero-cta { flex-direction: column; align-items: center; }
+    .hero-cta { gap: var(--space-2); }
+    .hero-cta .btn { padding-inline: var(--space-4); }
+    .hero-examples { flex-direction: column; align-items: center; }
   }
 </style>
