@@ -141,7 +141,7 @@ const isActive = (href: string) => (href === home ? path === href : path.startsW
     border-radius: var(--radius-sm);
     transition: all var(--transition);
   }
-  .nav-lang:hover { color: var(--accent-2); border-color: rgba(124,106,247,0.3); }
+  .nav-lang:hover { color: var(--accent-text); border-color: rgba(124,106,247,0.3); }
 
   .nav-theme {
     background: none;
@@ -155,7 +155,7 @@ const isActive = (href: string) => (href === home ? path === href : path.startsW
     color: var(--text-muted);
     transition: all var(--transition);
   }
-  .nav-theme:hover { color: var(--accent-2); border-color: rgba(124,106,247,0.3); }
+  .nav-theme:hover { color: var(--accent-text); border-color: rgba(124,106,247,0.3); }
 
   .theme-label {
     position: absolute;
@@ -227,7 +227,7 @@ const isActive = (href: string) => (href === home ? path === href : path.startsW
     padding: var(--space-2);
     color: var(--text-dim);
   }
-  .nav-panel a:hover, .nav-panel a.active { color: var(--accent-2); }
+  .nav-panel a:hover, .nav-panel a.active { color: var(--accent-text); }
   .nav-panel .nav-lang { width: fit-content; }
 
   @media (max-width: 640px) {

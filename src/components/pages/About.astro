@@ -229,7 +229,7 @@ const sv = lang === 'sv';
   }
   .bio-aside p { color: var(--text-dim); line-height: 1.65; margin: 0; }
   .bio-cv-note { font-size: .85rem; color: var(--text-muted); }
-  .bio-cv-note a { color: var(--accent-2); border-bottom: 1px solid rgba(167,139,250,.3); }
+  .bio-cv-note a { color: var(--accent-text); border-bottom: 1px solid rgba(167,139,250,.3); }
 
   /* Traits */
   .traits-section { background: var(--surface); }
@@ -252,7 +252,7 @@ const sv = lang === 'sv';
     font-size: .72rem;
     font-weight: 700;
     letter-spacing: .1em;
-    color: var(--accent-2);
+    color: var(--accent-text);
     opacity: .5;
     margin-bottom: var(--space-3);
   }
@@ -315,14 +315,14 @@ const sv = lang === 'sv';
   .timeline-body { flex: 1; }
   .timeline-header { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: var(--space-3); margin-bottom: var(--space-3); }
   .timeline-header h3 { font-size: 1.05rem; }
-  .timeline-org    { font-size: .875rem; color: var(--accent-2); font-weight: 500; display: block; margin-top: 2px; }
+  .timeline-org    { font-size: .875rem; color: var(--accent-text); font-weight: 500; display: block; margin-top: 2px; }
   .timeline-meta   { display: flex; flex-direction: column; align-items: flex-end; gap: var(--space-2); }
   .timeline-period { font-size: .8rem; color: var(--text-muted); font-weight: 500; }
   .timeline-summary { font-size: .9rem; color: var(--text-muted); line-height: 1.65; }
 
   /* Skills */
   .skills-section { background: var(--bg); }
-  .skills-section h2 { margin-bottom: var(--space-12); }
+  .skills-section h2 { margin-bottom: var(--space-12); hyphens: auto; overflow-wrap: anywhere; }
   .skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-6); }
   .skills-group { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: var(--space-6); }
   .skills-group h3 { margin-bottom: var(--space-4); font-size: .95rem; color: var(--text-dim); font-weight: 600; }
@@ -344,7 +344,7 @@ const sv = lang === 'sv';
   .edu-header { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: var(--space-2); }
   .edu-header h3 { font-size: 1.05rem; }
   .edu-period { font-size: .8rem; color: var(--text-muted); font-weight: 500; }
-  .edu-org { display: block; font-size: .875rem; color: var(--accent-2); font-weight: 500; margin-top: 2px; }
+  .edu-org { display: block; font-size: .875rem; color: var(--accent-text); font-weight: 500; margin-top: 2px; }
   .edu-summary { font-size: .9rem; color: var(--text-muted); line-height: 1.65; margin-top: var(--space-3); }
 
   /* Certs */
@@ -363,6 +363,7 @@ const sv = lang === 'sv';
     .skills-grid  { grid-template-columns: 1fr; }
   }
   @media (max-width: 640px) {
+    .skills-section h2 { font-size: clamp(1.5rem, 8vw, 2rem); }
     .timeline-header { flex-direction: column; }
     .timeline-meta   { align-items: flex-start; }
   }
