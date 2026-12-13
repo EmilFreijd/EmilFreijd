@@ -67,78 +67,78 @@ export function formatPeriod([start, end]: Period, lang: Lang): string {
 
 export const traits: DescribedItem[] = [
   {
-    title: { en: 'Systems thinking', sv: 'Systemtänkande' },
+    title: { en: 'Seeing the whole system', sv: 'Se helheten' },
     desc: {
-      en: 'I see wholes and dependencies quickly — understanding what actually drives a problem rather than what appears on the surface.',
-      sv: 'Ser helheter och beroenden snabbt. Förstår vad som faktiskt driver ett problem snarare än vad som syns på ytan.',
+      en: 'Before changing one part of a system, I want to know who relies on it and what else will change.',
+      sv: 'Innan vi ändrar en del av ett system vill jag veta vilka som använder den och vad mer som påverkas.',
     },
   },
   {
-    title: { en: 'Builder instinct', sv: 'Byggarinstinkt' },
+    title: { en: 'Building to learn', sv: 'Bygga för att förstå' },
     desc: {
-      en: "I rarely stop at the analysis. What draws me is actually changing things — building something that works in reality, not just in a presentation.",
-      sv: 'Stannar sällan vid analysen. Det som lockar är att faktiskt förändra — bygga något som fungerar i verkligheten, inte bara i en presentation.',
+      en: 'Give me a rough sketch or a simple prototype and I’ll have better questions to ask.',
+      sv: 'En enkel skiss eller prototyp hjälper mig att ställa bättre frågor.',
     },
   },
   {
-    title: { en: 'Organisational fluency', sv: 'Organisationsförståelse' },
+    title: { en: 'Finding the right people', sv: 'Få med rätt personer' },
     desc: {
-      en: 'Solutions need the right anchoring and timing to hold. Technology without organisational backing stalls in implementation.',
-      sv: 'Förstår att lösningar behöver rätt förankring och rätt timing för att hålla. Teknik utan organisatorisk bäring fastnar i implementeringen.',
+      en: 'I want the person who makes the decision and the person who lives with it in the same conversation.',
+      sv: 'Jag vill att den som fattar beslutet och den som ska leva med det får prata med varandra.',
     },
   },
   {
-    title: { en: 'Persistence', sv: 'Uthållighet' },
+    title: { en: 'Following through', sv: 'Följa upp' },
     desc: {
-      en: "I can carry complex tracks for a long time without losing direction. Change takes time, and that's fine.",
-      sv: 'Kan bära komplexa spår länge utan att tappa riktning. Förändring tar tid, och det är okej.',
+      en: 'I’m curious about what happens a few weeks after launch, when the team has moved on and the new routine is put to the test.',
+      sv: 'Jag är nyfiken på vad som händer några veckor efter lanseringen, när teamet har gått vidare och den nya rutinen sätts på prov.',
     },
   },
   {
-    title: { en: 'Pattern recognition', sv: 'Mönsterigenkänning' },
+    title: { en: 'Spotting patterns', sv: 'Känna igen mönster' },
     desc: {
-      en: "I find patterns in complexity quickly and can separate symptoms from root causes, even when the problem is poorly framed.",
-      sv: 'Hittar snabbt mönster i komplexitet och kan skilja på symptom och rotorsak, även när problemet är oklart formulerat.',
+      en: 'When several teams describe the same delay in different words, I look at what happens between them.',
+      sv: 'När flera team beskriver samma väntan med olika ord tittar jag på vad som händer mellan dem.',
     },
   },
   {
-    title: { en: 'Direction under uncertainty', sv: 'Riktning under osäkerhet' },
+    title: { en: 'Making a start', sv: 'Våga börja' },
     desc: {
-      en: 'I function well in high-ambiguity environments. Taking a direction and holding it without complete information is part of the work.',
-      sv: 'Fungerar väl i miljöer med hög ambiguitet. Att ta riktning och hålla den utan fullständig information är en del av arbetet.',
+      en: 'When we’re unsure, I like to find a small step we can take and agree on what would make us change course.',
+      sv: 'När vi är osäkra vill jag hitta ett litet steg vi kan ta och komma överens om vad som skulle få oss att tänka om.',
     },
   },
 ];
 
 export const proofPoints: DescribedItem[] = [
   {
-    title: { en: 'From symptom to structure', sv: 'Från symptom till struktur' },
+    title: { en: 'What keeps coming back?', sv: 'Vad återkommer?' },
     desc: {
-      en: "I start with why the problem arises, not what's visible on the surface. That produces solutions that don't need redoing next quarter.",
-      sv: 'Jag börjar med varför problemet uppstår, inte vad som syns på ytan. Det ger lösningar som inte behöver göras om nästa kvartal.',
+      en: 'If a release stalls twice, I want to trace the last handover. Which decision were we waiting for? Who could make it?',
+      sv: 'Om två releaser i rad kör fast vill jag gå igenom den senaste överlämningen. Vilket beslut väntade vi på? Vem kunde fatta det?',
     },
   },
   {
-    title: { en: 'Change that lasts', sv: 'Förändring som bär över tid' },
+    title: { en: 'What needs to start now?', sv: 'Vad behöver börja nu?' },
     desc: {
-      en: 'I build for durability — in the way of working, in the organisation, in the technology. Not to look good in the next status report.',
-      sv: 'Jag bygger för att det ska hålla — i arbetssättet, i organisationen, i tekniken. Inte för att det ska se bra ut i nästa statusrapport.',
+      en: 'I work backwards from the deadline. A test environment that takes twelve weeks to prepare can change what we need to do on Monday.',
+      sv: 'Jag räknar bakåt från leveransdagen. Om det tar tolv veckor att få en testmiljö på plats kan det ändra vad vi behöver göra redan på måndag.',
     },
   },
   {
-    title: { en: 'Technology meets reality', sv: 'Teknik möter vardag' },
+    title: { en: 'Who will use it?', sv: 'Vem ska använda det?' },
     desc: {
-      en: "The best systems are the ones that actually get used. I build at the intersection where technology, processes, and people's real needs converge.",
-      sv: 'De bästa systemen är de som faktiskt används. Jag bygger i skärningen där teknik, processer och människors faktiska behov möts.',
+      en: 'I ask someone who does the work to walk me through a real example. The interesting part is often the step they’ve had to invent themselves.',
+      sv: 'Jag ber någon som gör jobbet att visa ett riktigt exempel. Det mest intressanta är ofta det steg som personen själv har fått hitta på.',
     },
   },
 ];
 
 export const forwardItems: Localized[] = [
   { en: 'Technical strategy and systems change', sv: 'Teknisk strategi och systemförändring' },
-  { en: 'Complex delivery and change leadership', sv: 'Komplex leverans- och förändringsledning' },
+  { en: 'Leading change across teams', sv: 'Leda förändringar som berör flera team' },
   { en: 'Platform and architecture ownership', sv: 'Plattforms- och arkitekturansvar' },
-  { en: 'Eventually, an independent practice built on genuine systems understanding', sv: 'På sikt en egen praktik byggd på verklig systemförståelse' },
+  { en: 'In time, a business of my own', sv: 'På sikt en egen verksamhet' },
 ];
 
 export const timeline: CareerEntry[] = [
@@ -158,8 +158,8 @@ export const timeline: CareerEntry[] = [
     period: [[2025, 10], [2026, 6]],
     sector: 'public',
     summary: {
-      en: 'Owns and prioritises mission-critical digital platforms with long-term impact on organisational stability. Responsible for governance, architecture decisions, risk management, and roadmap in high-security environments.',
-      sv: 'Äger och prioriterar verksamhetskritiska digitala plattformar med långsiktig påverkan på organisationens stabilitet. Ansvarar för styrning, arkitekturval, riskhantering och roadmap i komplexa miljöer med höga krav på säkerhet och tillgänglighet.',
+      en: 'Managed and prioritised mission-critical digital platforms with long-term impact on organisational stability. Responsible for governance, architecture decisions, risk management, and roadmap in high-security environments.',
+      sv: 'Förvaltade och prioriterade verksamhetskritiska digitala plattformar med långsiktig påverkan på organisationens stabilitet. Ansvarade för styrning, arkitekturval, riskhantering och roadmap i komplexa miljöer med höga krav på säkerhet och tillgänglighet.',
     },
   },
   {
@@ -168,8 +168,8 @@ export const timeline: CareerEntry[] = [
     period: [[2025, 1]],
     sector: 'advisory',
     summary: {
-      en: 'Co-founded a strategic IT advisory initiative focused on AI, automation, and platform thinking — helping organisations treat IT as a value driver, not a cost centre.',
-      sv: 'Medgrundare av initiativ inom strategisk IT-rådgivning och ägarredo digitalisering. Fokus på AI, automation och plattformstänk som värdedrivare för organisationer som vill växa eller konsolidera.',
+      en: 'Co-founded Norumi to advise organisations on AI, automation and IT platforms.',
+      sv: 'Var med och grundade Norumi för att ge råd om AI, automatisering och IT-plattformar.',
     },
   },
   {

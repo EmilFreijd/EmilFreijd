@@ -64,29 +64,26 @@ const t = useTranslations(lang);
             </div>
             <div class="form-group">
               <label for="message">{t('contact.form.message')}</label>
-              <textarea id="message" name="message" rows="6"
+              <textarea aria-describedby="form-privacy" id="message" name="message" rows="6"
                 placeholder={t('contact.form.message.ph')}
                 maxlength="5000" data-fs-field required></textarea>
               <span data-fs-error="message" class="field-error"></span>
             </div>
+            <p id="form-privacy" class="form-privacy">{t('contact.form.privacy')}</p>
             <button type="submit" class="btn btn-primary form-submit" data-fs-submit-btn>
               {t('contact.form.submit')}
             </button>
-            <p class="form-privacy">{t('contact.form.privacy')}</p>
           </form>
         </div>
 
         <div class="contact-sidebar">
           <div class="contact-method">
-            <h3>{t('contact.li.heading')}</h3>
+            <h2>{t('contact.li.heading')}</h2>
             <p>{t('contact.li.desc')}</p>
             <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" class="contact-link">
               <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
               {t('contact.li.link')}
             </a>
-          </div>
-          <div class="contact-note">
-            <p><strong>{t('contact.note.label')}</strong> {t('contact.note.body')}</p>
           </div>
         </div>
 
@@ -109,7 +106,7 @@ const t = useTranslations(lang);
   .form-group input:focus,.form-group textarea:focus { border-color:var(--accent); }
   .form-submit { align-self:flex-start; }
   .form-submit[disabled] { opacity:.6; cursor:not-allowed; }
-  .form-privacy { max-width:600px;font-size:.78rem;color:var(--text-muted);line-height:1.6; }
+  .form-privacy { overflow-wrap:anywhere;max-width:600px;font-size:.78rem;color:var(--text-muted);line-height:1.6; }
 
   /* Formspree SDK states */
   .form-success,.form-error-global { display:none; }
@@ -120,13 +117,10 @@ const t = useTranslations(lang);
   [data-fs-success][data-fs-active],[data-fs-error][data-fs-active] { display:block; }
   .contact-sidebar { display:flex;flex-direction:column;gap:var(--space-6); }
   .contact-method { background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:var(--space-6); }
-  .contact-method h3 { font-size:.95rem;margin-bottom:var(--space-2); }
+  .contact-method h2 { font-size:.95rem;margin-bottom:var(--space-2); }
   .contact-method p  { font-size:.875rem;color:var(--text-muted);line-height:1.6;margin-bottom:var(--space-4); }
   .contact-link { display:inline-flex;align-items:center;gap:var(--space-2);font-size:.875rem;font-weight:600;color:var(--accent-text);transition:gap var(--transition); }
   .contact-link:hover { gap:var(--space-3); }
-  .contact-note { background:var(--surface-2);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:var(--radius-sm);padding:var(--space-5); }
-  .contact-note p { font-size:.85rem;color:var(--text-muted);line-height:1.65; }
-  .contact-note strong { color:var(--text-dim); }
   @media (max-width:900px) { .contact-grid { grid-template-columns:1fr; } }
   @media (max-width:600px) { .form-row { grid-template-columns:1fr; } }
 </style>
