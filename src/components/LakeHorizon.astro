@@ -1,5 +1,9 @@
+---
+interface Props { offCourse?: boolean }
+const { offCourse = false } = Astro.props;
+---
 <!-- A view north across Vättern. Stretch the shoreline, keep the sun and boat to scale. -->
-<div class="lake" aria-hidden="true">
+<div class:list={["lake", { "off-course": offCourse }]} aria-hidden="true">
   <div class="sun"></div>
   <svg class="shore" viewBox="0 0 1440 160" preserveAspectRatio="none">
     <path opacity=".23" d="M0 25 Q95 22 165 51 T350 74 T520 92 L730 100 H0Z M1440 7 Q1350 22 1290 43 T1140 69 T975 88 L780 100 H1440Z"/>
@@ -18,13 +22,28 @@
   </svg>
 </div>
 
+<script is:inline data-astro-rerun>
+  // Runs again on Astro navigation. The default sunset also works without JS.
+  (() => {
+    const lake = document.currentScript?.previousElementSibling;
+    if (!lake?.classList.contains('lake')) return;
+    const hour = new Date().getHours();
+    lake.dataset.sky = hour < 5 || hour >= 22 ? 'night' : hour < 10 ? 'dawn' : hour < 17 ? 'day' : 'dusk';
+  })();
+</script>
+
 <style>
+  .lake[data-sky="dawn"] { --disc: #fff3d4; --rim: #f7a9ac; --haze: #f7a9ac38; }
+  .lake[data-sky="day"] { --disc: #fff9db; --rim: #f8c56a; --haze: #83bffa40; }
+  .lake[data-sky="night"] { --disc: #ecf1ff; --rim: #a4b8ef; --haze: #99adff30; }
+  .lake.off-course .sail { left: 18%; rotate: -9deg; }
+
   .lake {
     position: relative;
     height: clamp(6rem, 12vw, 12rem);
     color: var(--accent-2);
     background: linear-gradient(transparent 62.5%, var(--surface)),
-                radial-gradient(ellipse 42% 65% at 50% 63%, #ffad7838, transparent);
+                radial-gradient(ellipse 42% 65% at 50% 63%, var(--haze, #ffad7838), transparent);
     overflow: hidden;
     pointer-events: none;
   }
@@ -37,8 +56,8 @@
     height: 40%;
     aspect-ratio: 2;
     border-radius: 100% 100% 0 0 / 200% 200% 0 0;
-    background: linear-gradient(#ffe5af, #ff917a);
-    box-shadow: 0 0 50px #ffa76855;
+    background: linear-gradient(var(--disc, #ffe5af), var(--rim, #ff917a));
+    box-shadow: 0 0 50px var(--haze, #ffa76855);
   }
   .reflection {
     position: absolute;
@@ -46,12 +65,15 @@
     top: 62.5%;
     left: 50%;
     transform: translateX(-50%);
-    color: #ff9a70;
+    color: var(--rim, #ff9a70);
     opacity: .8;
   }
   .sail { position: absolute; height: 42%; bottom: 29%; left: 69%; fill: var(--text); color: var(--text); }
   @media (prefers-reduced-motion: no-preference) {
-    .sail { animation: arrive 3.5s ease-out; }
-    @keyframes arrive { from { transform: translateX(24%); } }
+    .sail { animation: arrive 4.5s ease-out; }
+    @keyframes arrive {
+      from { transform: translateX(12%); }
+      50% { transform: translate(5%, -1.5%) rotate(1deg); }
+    }
   }
 </style>

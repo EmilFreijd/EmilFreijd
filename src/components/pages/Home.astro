@@ -57,7 +57,7 @@ const work = localizeStream(allStream, lang)
                   ))}
                 </div>
               )}
-              <span class="work-cta">{t('work.read')}</span>
+              <span class="work-cta">{t(e.data.kind === 'tool' ? 'work.try' : 'work.read')}</span>
             </a>
           ))}
         </div>
