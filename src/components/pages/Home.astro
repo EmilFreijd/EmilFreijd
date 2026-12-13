@@ -29,10 +29,6 @@ const work = localizeStream(allStream, lang)
         <a href={getPath(lang, 'stream')} class="btn btn-primary">{t('hero.cta.primary')}</a>
         <a href={getPath(lang, 'contact')} class="btn btn-ghost">{t('hero.cta.secondary')}</a>
       </div>
-      <div class="hero-examples">
-        <a href={getPath(lang, 'stream/design-thinking-lab')}>{t('hero.lab')} <span aria-hidden="true">→</span></a>
-        <a href={getPath(lang, 'stream/visual-roadmap')}>{t('hero.roadmap')} <span aria-hidden="true">→</span></a>
-      </div>
     </div>
     <LakeHorizon />
   </section>
@@ -192,7 +188,7 @@ const work = localizeStream(allStream, lang)
     background: radial-gradient(ellipse at 50% 100%, var(--accent-glow), transparent 70%);
     text-align: center;
   }
-  .hero-content { padding: 0 clamp(1rem, 4vw, 2rem); }
+  .hero-content { padding: 0 clamp(1rem, 4vw, 2rem) var(--space-6); }
   .hero-name {
     display:block;font-size:clamp(2.6rem,8vw,6rem);font-weight:800;letter-spacing:-.03em;line-height:1.05;
     background: var(--gradient-text);
@@ -208,21 +204,6 @@ const work = localizeStream(allStream, lang)
     margin: 0 auto var(--space-8);
     text-wrap: balance;
   }
-  .hero-examples {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 0 var(--space-8);
-    margin-top: var(--space-5);
-  }
-  .hero-examples a {
-    padding: var(--space-2) 0;
-    color: var(--accent-text);
-    font-size: .925rem;
-    font-weight: 600;
-    text-underline-offset: .25em;
-  }
-  .hero-examples a:hover, .hero-examples a:focus-visible { text-decoration: underline; }
   .hero-cta   { display:flex;gap:var(--space-4);justify-content:center;flex-wrap:wrap; }
   /* About teaser */
   .about-section { background: var(--bg); }
@@ -293,6 +274,5 @@ const work = localizeStream(allStream, lang)
   @media (max-width: 600px) {
     .hero-cta { gap: var(--space-2); }
     .hero-cta .btn { padding-inline: var(--space-4); }
-    .hero-examples { flex-direction: column; align-items: center; }
   }
 </style>

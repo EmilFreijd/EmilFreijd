@@ -23,9 +23,7 @@ export const ui = {
 
     // Hero
     'hero.title':         'IT Object Leader at Saab',
-    'hero.subtitle':      'I love a hard problem and the first sketch of a solution. As an IT leader, I also want to know who’ll be looking after it three years from now.',
-    'hero.lab':           'How I ran the Design Lab',
-    'hero.roadmap':       'Try my visual roadmap',
+    'hero.subtitle':      'I like solving tricky problems with other people, especially when we see things differently.',
     'hero.cta.primary':   'Explore my work',
     'hero.cta.secondary': 'Get in touch',
 
@@ -195,9 +193,7 @@ export const ui = {
 
     // Hero
     'hero.title':         'IT Object Leader på Saab',
-    'hero.subtitle':      'Jag gillar svåra problem och den första skissen på en lösning. Som IT-ledare vill jag också veta vem som tar hand om den om tre år.',
-    'hero.lab':           'Så ledde jag Design Labbet',
-    'hero.roadmap':       'Prova min visuella roadmap',
+    'hero.subtitle':      'Jag gillar att lösa knepiga problem tillsammans med andra. Allra helst när vi ser olika på saken.',
     'hero.cta.primary':   'Se arbeten och texter',
     'hero.cta.secondary': 'Kontakta mig',
 
