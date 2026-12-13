@@ -15,7 +15,7 @@
   --essay-text:    #fb923c;
   --accent-glow:   rgba(124,106,247,0.18);
   --text:          #e2e4f0;
-  --text-muted:    #6b7280;
+  --text-muted:    #969bad;
   --text-dim:      #9ca3af;
   --nav-scrolled:  rgba(8,8,16,0.88);
   --hero-grid:     rgba(255,255,255,0.025);
@@ -107,7 +107,7 @@ h3 { font-size: 1.15rem; font-weight: 700; }
   font-weight: 600;
   letter-spacing: 0.15em;
   text-transform: uppercase;
-  color: var(--accent-2);
+  color: var(--accent-text);
   margin-bottom: var(--space-3);
 }
 
@@ -140,12 +140,12 @@ h3 { font-size: 1.15rem; font-weight: 700; }
 }
 
 .btn-primary {
-  background: var(--accent);
+  background: #6045ce;
   color: #fff;
   box-shadow: 0 0 30px rgba(124,106,247,0.35);
 }
 .btn-primary:hover {
-  background: var(--accent-2);
+  background: #5037b8;
   box-shadow: 0 0 45px rgba(124,106,247,0.55);
   transform: translateY(-2px);
 }
@@ -192,7 +192,7 @@ h3 { font-size: 1.15rem; font-weight: 700; }
   transition: all var(--transition);
 }
 .tag:hover {
-  color: var(--accent-2);
+  color: var(--accent-text);
   border-color: rgba(124,106,247,0.3);
   background: var(--accent-glow);
 }
