@@ -237,16 +237,19 @@ h3 { font-size: 1.15rem; font-weight: 700; }
 }
 
 /* ─── Reveal animation ─────────────────────────────────────────── */
-/* Only hide reveal-animated content when JS is available to reveal it
-   (the .js class is set by an inline script in BaseLayout). */
-.js [data-reveal] {
-  opacity: 0;
-  transform: translateY(24px);
-  transition: opacity 0.6s ease, transform 0.6s ease;
-}
-.js [data-reveal].revealed {
-  opacity: 1;
-  transform: translateY(0);
+/* Keep content readable even when scripts or scroll timelines are unavailable. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) and (animation-range: entry 0% entry 30%) {
+    [data-reveal] {
+      animation: enter-card linear;
+      animation-timeline: view();
+      animation-range: entry 0% entry 30%;
+    }
+    @keyframes enter-card {
+      from { translate: 0 8px; }
+      to { translate: 0 0; }
+    }
+  }
 }
 
 /* ─── Reduced motion ───────────────────────────────────────────── */
@@ -258,12 +261,6 @@ h3 { font-size: 1.15rem; font-weight: 700; }
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
-  }
-
-  /* Show reveal-animated content immediately */
-  .js [data-reveal] {
-    opacity: 1;
-    transform: none;
   }
 
   /* Disable view-transition animations */

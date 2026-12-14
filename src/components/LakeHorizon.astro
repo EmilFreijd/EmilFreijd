@@ -27,7 +27,9 @@ const { offCourse = false } = Astro.props;
   (() => {
     const lake = document.currentScript?.previousElementSibling;
     if (!lake?.classList.contains('lake')) return;
-    const hour = new Date().getHours();
+    const now = new Date();
+    const hour = now.getHours();
+    lake.dataset.season = ['winter', 'spring', 'summer', 'autumn'][Math.floor(((now.getMonth() + 1) % 12) / 3)];
     lake.dataset.sky = hour < 5 || hour >= 22 ? 'night' : hour < 10 ? 'dawn' : hour < 17 ? 'day' : 'dusk';
   })();
 </script>
@@ -36,12 +38,29 @@ const { offCourse = false } = Astro.props;
   .lake[data-sky="dawn"] { --disc: #fff3d4; --rim: #f7a9ac; --haze: #f7a9ac38; }
   .lake[data-sky="day"] { --disc: #fff9db; --rim: #f8c56a; --haze: #83bffa40; }
   .lake[data-sky="night"] { --disc: #ecf1ff; --rim: #a4b8ef; --haze: #99adff30; }
+  .lake[data-season="winter"] { --shore: #80b7e5; }
+  .lake[data-season="spring"] { --shore: #68bfa2; }
+  .lake[data-season="summer"] { --shore: #638fef; }
+  .lake[data-season="autumn"] { --shore: #da8955; }
+  .lake[data-sky="night"]::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    opacity: .7;
+    background:
+      radial-gradient(circle at 16% 12%, var(--text) 1px, transparent 1.5px),
+      radial-gradient(circle at 25% 24%, var(--accent-2) 1.5px, transparent 2px),
+      radial-gradient(circle at 32% 14%, var(--text) 1px, transparent 1.5px),
+      radial-gradient(circle at 59% 9%, var(--text) 1px, transparent 1.5px),
+      radial-gradient(circle at 75% 19%, var(--text) 1px, transparent 1.5px),
+      radial-gradient(circle at 82% 10%, var(--accent-2) 1.5px, transparent 2px);
+  }
   .lake.off-course .sail { left: 18%; rotate: -9deg; }
 
   .lake {
     position: relative;
     height: clamp(6rem, 12vw, 12rem);
-    color: var(--accent-2);
+    color: color-mix(in srgb, var(--accent-2), var(--shore, var(--accent-2)) 55%);
     background: linear-gradient(transparent 62.5%, var(--surface)),
                 radial-gradient(ellipse 42% 65% at 50% 63%, var(--haze, #ffad7838), transparent);
     overflow: hidden;

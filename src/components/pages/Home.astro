@@ -1,4 +1,5 @@
 ---
+import WorkPreview from '@/components/WorkPreview.astro';
 import LakeHorizon from '@/components/LakeHorizon.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { useTranslations, getPath, localizeStream, type Lang } from '@/i18n/utils';
@@ -46,6 +47,7 @@ const work = localizeStream(allStream, lang)
             <a href={getPath(lang, `stream/${e.id}`)} class="work-card" data-reveal>
               <div class="work-card-header">
                 <span class="work-tag">{t(`stream.kind.${e.data.kind}`)}</span>
+                <WorkPreview id={e.id} />
                 <span class="work-year">{e.data.date.getFullYear()}</span>
               </div>
               <h3 lang={e.data.lang}>{e.data.title}</h3>
@@ -244,7 +246,7 @@ const work = localizeStream(allStream, lang)
   .work-grid { display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%, 320px), 1fr));gap:var(--space-6); }
   .work-card { display:flex;flex-direction:column;background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius);padding:var(--space-8);transition:all var(--transition); }
   .work-card:hover { border-color:rgba(124,106,247,.25);transform:translateY(-3px);box-shadow:0 16px 40px rgba(0,0,0,.3); }
-  .work-card-header { display:flex;justify-content:space-between;align-items:center;margin-bottom:var(--space-4); }
+  .work-card-header { display:flex;gap:var(--space-2);justify-content:space-between;align-items:center;margin-bottom:var(--space-4); }
   .work-tag  { font-size:.75rem;font-weight:600;color:var(--accent-text);background:rgba(124,106,247,.1);border:1px solid rgba(124,106,247,.2);padding:.25rem .7rem;border-radius:99px;text-transform:capitalize; }
   .work-year { font-size:.8rem;color:var(--text-muted);font-weight:500; }
   .work-card h3 { margin-bottom:var(--space-3); }
