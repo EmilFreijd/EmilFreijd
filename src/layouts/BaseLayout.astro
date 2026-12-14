@@ -125,8 +125,7 @@ const serializeJsonLd = (value: unknown) => JSON.stringify(value).replaceAll('<'
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="theme-color" content="#080810" />
 
-    <!-- Theme: runs before paint to prevent flash. Also marks JS as available
-         so CSS only hides reveal-animated content when it can be revealed.
+    <!-- Theme: runs before paint to prevent flash.
          Re-applied after every view-transition swap, which replaces <html> attributes. -->
     <script is:inline>
       (function () {
@@ -141,7 +140,6 @@ const serializeJsonLd = (value: unknown) => JSON.stringify(value).replaceAll('<'
           const theme = stored === 'dark' || stored === 'light' ? stored : (prefersDark ? 'dark' : 'light');
           document.documentElement.setAttribute('data-theme', theme);
           document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#080810' : '#f4f5fb');
-          document.documentElement.classList.add('js');
         }
         applyTheme();
         document.addEventListener('astro:after-swap', applyTheme);
@@ -155,25 +153,5 @@ const serializeJsonLd = (value: unknown) => JSON.stringify(value).replaceAll('<'
       <slot />
     </main>
     <Footer lang={lang} />
-
-    <script>
-      // Scroll reveal — re-run after every (view-transition) navigation
-      function initReveal() {
-        const observer = new IntersectionObserver(
-          entries => entries.forEach(e => {
-            if (e.isIntersecting) {
-              e.target.classList.add('revealed');
-              observer.unobserve(e.target);
-            }
-          }),
-          { threshold: 0.12 }
-        );
-        document.querySelectorAll('[data-reveal]').forEach((el, i) => {
-          (el as HTMLElement).style.transitionDelay = `${(i % 3) * 0.1}s`;
-          observer.observe(el);
-        });
-      }
-      document.addEventListener('astro:page-load', initReveal);
-    </script>
   </body>
 </html>
