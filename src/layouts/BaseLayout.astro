@@ -130,6 +130,8 @@ const serializeJsonLd = (value: unknown) => JSON.stringify(value).replaceAll('<'
     <script is:inline>
       (function () {
         function applyTheme() {
+          // Nav uses html.js to enable the theme switch and mobile menu.
+          document.documentElement.classList.add('js');
           let stored = null;
           try {
             stored = localStorage.getItem('theme');
