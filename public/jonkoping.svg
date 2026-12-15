@@ -139,13 +139,47 @@
     </g>
     <path d="M2 0v86M5 0v86M9 0v86M14 0v86M19 0v86M24 0v86M28 0v86M31 0v86" stroke="#181932" opacity=".76"/>
   </g>
-  <!-- JTH: brick wings and an illuminated glass entrance. -->
-  <path fill="#412e42" d="M769 248v-39h51v-7h53v15h20v31Z"/>
-  <path stroke="#181a35" stroke-width="3" d="M767 208h51m0-7h57"/>
-  <path stroke="#ffcf89" stroke-width="4" stroke-dasharray="4 3 4 3 4 10" d="M773 216h39m-39 9h43m-43 9h44m10-24h42m-42 9h42m-42 9h42m-42 9h42"/>
-  <path fill="#f3b877" stroke="#171a35" stroke-width="2" d="M799 248v-43l30-8v51Z"/>
-  <path stroke="#393553" stroke-width="1.5" d="M805 204v44m6-45v45m6-47v47m6-49v49m-24-36 30-7m-30 15 30-6m-30 14 30-4m-30 12 30-2"/>
-  <path fill="#191b37" d="M795 232l39-5v4l-39 5Z"/>
+  <!-- Science Park Towers: overlapping volumes, recessed windows and vertical fins. -->
+  <g transform="translate(861 247)">
+    <path fill="#343250" d="M-11 0v-52l14-4 18 2V0Z"/>
+    <path fill="#565271" d="M-11-52l14-4v56h-14Z"/>
+    <path fill="#292a48" d="M49 0v-65l17-4 16 4V0Z"/>
+    <path fill="#595572" d="M49-65l17-4V0H49Z"/>
+    <path fill="#272942" d="M6 0v-88l19-5 17 4V0Z"/>
+    <path fill="#53516c" d="M6-88l19-5V0H6Z"/>
+    <path fill="#3c3b59" d="M30 0v-72l18-5 14 4V0Z"/>
+    <path fill="#67617e" d="M30-72l18-5V0H30Z"/>
+    <g fill="none" stroke="#1b203e" stroke-width="3.6" stroke-dasharray="3.5 3.4">
+      <path d="M-8-50v42M-3-51v43M2-52v44M10-85v77M15-86v78M20-87v79M27-88v80M33-86v10M38-85v8"/>
+      <path d="M34-69v61M39-70v62M44-71v63M51-72v64M56-71v63M64-65v57M69-65v57M74-64v56M79-63v55"/>
+    </g>
+    <g fill="none" stroke="#f8c58e" stroke-width="3.2" stroke-dasharray="3.5 3.4">
+      <path d="M-8-43v4M-3-51v10M2-38v11M10-85v4M15-86v11M20-87v4M27-88v4M33-86v4M38-85v4"/>
+      <path d="M10-64v11M15-65v4M20-73v4M27-53v11M10-37v4M20-46v11M15-31v4M34-62v4M39-63v4M44-71v11M51-72v4M56-71v4M39-42v11M44-43v4M56-50v4M64-44v4M69-58v4M74-57v4M79-42v11"/>
+    </g>
+    <path fill="none" stroke="#9e8c93" d="M6-88l19-5 17 4M30-72l18-5 14 4M49-77v58M25-93v72"/>
+    <path fill="#171c35" d="M-13 0v-18l62-5 35 4V0Z"/>
+    <path stroke="#ffca8a" stroke-width="5" stroke-dasharray="3 2 6 3 2 4" d="M-9-13l58-5 31 4"/>
+  </g>
+  <!-- JTH: deep brick returns, stepped glazing and a projecting entrance canopy. -->
+  <g transform="translate(768 240)">
+    <path fill="#713f48" d="M0 0v-38l19-4 23-5 47 4V0Z"/>
+    <path fill="#40283d" d="M89-43l14 7V0H89Z"/>
+    <path fill="#955750" d="M42-47l47 4v4l-47-4Z"/>
+    <g transform="translate(45 -40) skewY(5)">
+      <path stroke="#171e34" stroke-width="6" d="M0 2h41M0 12h41M0 22h41M0 32h41"/>
+      <path stroke="#ffca86" stroke-width="4" stroke-dasharray="4 2 4 8 4 2 4 2 4 2" d="M1 2h39M7 12h33M1 22h39M13 32h26"/>
+      <path stroke="#bd7160" d="M-1 6h43M-1 16h43M-1 26h43"/>
+    </g>
+    <path fill="#1e243b" d="M7 0v-50l34 4V0Z"/>
+    <path fill="#819fc0" d="M9-48l30 4v35L9-6Z"/>
+    <path fill="#445579" d="M9-48l30 4v6L9-14ZM9-10l30-23v24Z"/>
+    <path fill="#ffc47d" d="M9-30l30 1v5H9ZM9-17l30-1v9L9-6Z"/>
+    <path stroke="#222e49" stroke-width="1.3" d="M13-48v40M18-47v39M23-46v38M28-46v38M33-45v37M38-44v36M9-42l30 3M9-36l30 2M9-30l30 1M9-24h30M9-17l30-1"/>
+    <path fill="#181c36" d="M2-14l34-2 11 3-37 3Z"/>
+    <path stroke="#e1be94" d="M2-14l34-2 11 3"/>
+    <path fill="#c47b62" d="M3-40l4-1v30H3ZM40-47l3-1v35h-3Z"/>
+  </g>
   <path fill="#11142b" d="M0 241L249 250 621 247 934 251 1440 239V262H0Z"/>
   <g>
     <use opacity=".55" href="#quay" x="0" y="258"/><use href="#quay" x="132" y="256"/>
