@@ -179,6 +179,7 @@ const work = localizeStream(allStream, lang)
         </div>
       </div>
     </div>
+    <img class="evening" src="/jonkoping.svg" alt="" width="1440" height="380" loading="lazy" />
   </section>
 
 </BaseLayout>
@@ -260,7 +261,18 @@ const work = localizeStream(allStream, lang)
   .work-footer { display:flex;justify-content:center;margin-top:var(--space-12); }
 
   /* CTA strip */
-  .cta-strip { background: var(--bg); }
+  .cta-strip { background: var(--bg); padding-bottom: 0; }
+  .evening {
+    display: block;
+    width: 100%;
+    /* Crop the hills on narrow screens, keeping the skyline to scale. */
+    height: max(14rem, 26.39vw);
+    object-fit: cover;
+    margin-top: var(--space-8);
+  }
+  :global([data-theme="light"]) .evening {
+    mask-image: linear-gradient(transparent, #000 40%);
+  }
   .cta-inner { display:flex;align-items:center;justify-content:space-between;gap:var(--space-8);flex-wrap:wrap; }
   .cta-text h2 { margin-bottom:var(--space-3); }
   .cta-text p  { color:var(--text-muted);max-width:500px;font-size:1.025rem; }

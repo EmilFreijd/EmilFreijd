@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="380" viewBox="0 0 1440 380">
+  <title>Jönköping</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .reflections { animation: settle 4s ease-out; }
+      @keyframes settle {
+        from { opacity: .42; }
+        50% { opacity: .95; }
+        to { opacity: .8; }
+      }
+    }
+  </style>
+  <defs>
+    <radialGradient id="sky" cx="50%" cy="105%" r="104%">
+      <stop stop-color="#ffbe87"/>
+      <stop offset=".18" stop-color="#ae7592"/>
+      <stop offset=".42" stop-color="#51477b"/>
+      <stop offset=".7" stop-color="#242750"/>
+      <stop offset="1" stop-color="#080810"/>
+    </radialGradient>
+    <linearGradient id="lake" x2="0" y2="1">
+      <stop stop-color="#373863"/>
+      <stop offset=".35" stop-color="#1b2041"/>
+      <stop offset="1" stop-color="#0f0f1a"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#ffda99" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#ffbe86" stop-opacity="0"/>
+    </radialGradient>
+    <path id="star" d="M0-5Q.5-.5 4 0Q.5.5 0 5Q-.5.5-4 0Q-.5-.5 0-5" fill="#fff5df"/>
+    <g id="lamp">
+      <circle r="12" fill="url(#halo)"/>
+      <circle r="1.6" fill="#fff2b0"/>
+    </g>
+    <g id="glimmer">
+      <ellipse cy="9" rx="8" ry="38" fill="url(#halo)" opacity=".55"/>
+      <path d="M-5 2h10m-7 3h7m-12 3h9m-4 4h7m-8 5h4m-7 6h7m-2 7h3m-1 9h5m-10 10h3" stroke="#ffc37d" stroke-linecap="round"/>
+    </g>
+    <path id="block" d="M0 0v-17h9v-6l8-5 8 5v8h4v-4h14v-7h4v7h6v8h4v-10h18v6h6v-8l7-5 7 5v10h12v13Z"/>
+    <g id="windows" stroke="#ffc687" stroke-width="2" stroke-dasharray="2 4 1 4 2 9 2 3 2 12 2 3 2 6 1 5">
+      <path d="M0 0h98M12 5h61" opacity=".8"/>
+      <path d="M-3 10h97" opacity=".45"/>
+    </g>
+    <g id="quay">
+      <path d="M0 0v-8h24v-4h19v5h12v-9h29v8h27v-3h21v11Z" fill="#11142b"/>
+      <path d="M3-5h127" stroke="#ffa574" stroke-width="2" stroke-dasharray="2 3 3 7 2 4 2 11"/>
+      <use href="#lamp" x="30" y="-3"/><use href="#lamp" x="91" y="-3"/>
+    </g>
+  </defs>
+
+  <path fill="#080810" d="M0 0h1440v260H0z"/>
+  <rect width="1440" height="260" fill="url(#sky)"/>
+  <!-- A few bright stars among fainter pinpoints. -->
+  <g stroke="#e0e5ff" stroke-linecap="round" fill="none">
+    <path stroke-width="1.4" opacity=".7" d="M58 93h0M129 130h0M208 52h0M294 106h0M326 87h0M437 121h0M456 65h0M494 138h0M522 93h0M564 49h0M587 104h0M624 144h0M651 74h0M672 94h0M720 44h0M754 107h0M825 124h0M868 75h0M912 115h0M968 59h0M1017 97h0M1098 76h0M1134 124h0M1249 99h0M1327 61h0M1400 112h0"/>
+    <path stroke-width="2.4" opacity=".85" d="M88 59h0M245 111h0M376 124h0M417 91h0M550 135h0M608 81h0M637 97h0M697 57h0M739 140h0M803 56h0M862 115h0M973 144h0M1058 67h0M1198 113h0M1377 88h0"/>
+  </g>
+  <path stroke="#b3bbfa" stroke-width="1.2" stroke-linecap="round" opacity=".52" d="M106 115h0M164 95h0M221 77h0M279 141h0M402 58h0M446 140h0M525 65h0M554 87h0M597 151h0M608 123h0M613 69h0M623 77h0M650 115h0M655 48h0M688 108h0M706 82h0M730 126h0M774 151h0M832 72h0M839 113h0M854 100h0M873 132h0M906 90h0M989 102h0M1021 120h0M1097 142h0M1127 64h0M1156 92h0M1274 56h0M1369 112h0"/>
+  <use href="#star" x="181" y="77"/><use href="#star" x="360" y="64"/>
+  <use href="#star" x="599" y="67"/><use href="#star" x="713" y="103"/>
+  <use href="#star" x="935" y="86"/><use href="#star" x="1160" y="61"/>
+  <circle cx="788" cy="90" r="52" fill="url(#halo)" opacity=".45"/>
+  <path fill="#fff3cd" d="M790 76a14 14 0 1 0 12 21 15 15 0 0 1-12-21Z"/>
+
+  <!-- Hills and distant lights seen from the lake. -->
+  <path fill="#47436c" d="M0 135Q92 136 193 169T386 185Q445 181 513 205T652 218Q774 193 864 209T1036 182Q1100 167 1192 179T1440 125V260H0Z"/>
+  <path fill="#303259" d="M0 147Q77 169 152 165T319 197Q399 219 474 207T626 230L806 226Q965 189 1037 199T1196 189Q1280 151 1340 161T1440 147V260H0Z"/>
+  <path fill="none" stroke="#ffce91" stroke-width="1.6" stroke-dasharray="2 6 1 4 3 15 2 9 1 5 1 11" d="M0 178Q116 176 235 198T446 215M118 192Q220 201 326 226M846 235Q921 205 998 211T1172 207Q1280 172 1440 178M1231 203L1410 189"/>
+  <path fill="#202344" d="M0 190Q117 193 249 221T490 231L755 242Q922 221 1034 225T1210 213Q1320 182 1440 196V260H0Z"/>
+  <g fill="#191c38">
+    <use href="#block" x="238" y="259"/><use href="#block" x="345" y="251"/>
+    <use href="#block" x="452" y="255"/><use href="#block" x="559" y="250"/>
+    <use href="#block" x="666" y="254"/><use href="#block" x="773" y="248"/>
+    <use href="#block" x="880" y="257"/><use href="#block" x="987" y="251"/>
+    <use href="#block" x="1094" y="259"/>
+  </g>
+  <use href="#windows" x="307" y="239"/><use href="#windows" x="460" y="241"/>
+  <use href="#windows" x="564" y="237"/><use href="#windows" x="705" y="240"/>
+  <use href="#windows" x="868" y="236"/><use href="#windows" x="995" y="239"/>
+
+  <!-- Sofia church, the old match factory and the harbour. -->
+  <g fill="#14172f">
+    <path d="M638 248v-23l10-12h14v-13l4-9 5-37 5 37 4 9v20h5l11-12 13 14h10l10 9v17Z"/>
+    <path d="M660 208l2-19 3 19m12 0 3-19 2 19M685 224l2-16 3 16M705 224l2-16 3 16"/>
+    <path stroke="#181932" d="M671 163v-16m-3 5h6"/>
+    <path fill="#77516a" d="M671 160v39l-5-7Z"/>
+    <circle cx="671" cy="203" r="3" fill="#ffe1a0"/>
+    <path stroke="#ffc481" stroke-width="2" d="M668 213v9m6-9v9m-26 7v7m6-7v7m41-12v9m5-9v9m6-9v9"/>
+    <path d="M792 251v-24l11-7 11 7v-7l12 7v-7l10 6 2-43h-1v-4h8v4h-1l2 44h28v24Z"/>
+    <path stroke="#ca836c" d="M838 183h6m-7 42 2-40"/>
+    <path stroke="#ffd28c" stroke-width="4" stroke-dasharray="3 4" d="M796 232h77m-77 8h77"/>
+    <path d="M508 250v-26l9-10 9 10v26m-10-33v-13h2v13"/>
+    <path stroke="#d7a080" d="M516 228v9m4-9v9"/>
+  </g>
+  <path fill="#11142b" d="M0 241L249 250 621 247 934 251 1440 239V262H0Z"/>
+  <g>
+    <use opacity=".55" href="#quay" x="0" y="258"/><use href="#quay" x="132" y="256"/>
+    <use opacity=".45" href="#quay" x="264" y="259"/><use opacity=".68" href="#quay" x="396" y="257"/>
+    <use href="#quay" x="528" y="260"/><use opacity=".86" href="#quay" x="660" y="258"/>
+    <use href="#quay" x="792" y="260"/><use opacity=".55" href="#quay" x="924" y="257"/>
+    <use href="#quay" x="1056" y="260"/><use opacity=".72" href="#quay" x="1188" y="256"/>
+    <use opacity=".5" href="#quay" x="1320" y="259"/>
+  </g>
+  <path fill="#10132a" d="M0 235l94 7 28 10 92 3 19 5H0Z M1440 228l-51 9-54 12-73 2-36 9h214Z"/>
+  <path fill="url(#lake)" d="M0 260h1440v120H0z"/>
+  <path stroke="#f6bc90" opacity=".6" stroke-dasharray="45 18 2 4 97 39 15 3" d="M0 260h1440"/>
+  <g class="reflections" opacity=".8">
+    <use href="#glimmer" transform="translate(162 260) scale(1 .5)"/>
+    <use href="#glimmer" transform="translate(355 260) scale(1 .8)"/>
+    <use href="#glimmer" transform="translate(426 260) scale(1 .4)"/>
+    <use href="#glimmer" transform="translate(558 260) scale(1.3 .8)"/>
+    <use href="#glimmer" transform="translate(619 260) scale(1 .5)"/>
+    <use href="#glimmer" transform="translate(690 260) scale(1.6 1.4)"/>
+    <use href="#glimmer" transform="translate(751 260) scale(1 .6)"/>
+    <use href="#glimmer" transform="translate(822 260) scale(1.2 1)"/>
+    <use href="#glimmer" transform="translate(883 260) scale(1 .4)"/>
+    <use href="#glimmer" transform="translate(1015 260) scale(1.5 .9)"/>
+    <use href="#glimmer" transform="translate(1147 260) scale(1 .5)"/>
+    <use href="#glimmer" transform="translate(1218 260) scale(1 .8)"/>
+  </g>
+  <path stroke="#959ad5" opacity=".38" stroke-linecap="round" d="M82 284h98m26 0h36m30-13h58m-42 28h143m-92 7h31m114-29h63m28 11h29m34-15h39m-94 45h63m8 0h24m-12-16h38m20-22h77m-50 13h33m-8 24h59m22-44h103m37 18h15m17 0h64m55-19h32m-10 33h92m47-28h110"/>
+</svg>
