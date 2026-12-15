@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="380" viewBox="0 0 1440 380">
+  <title>Jönköping</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .reflections { animation: settle 4s ease-out; }
+      @keyframes settle {
+        from { opacity: .42; }
+        50% { opacity: .95; }
+        to { opacity: .8; }
+      }
+    }
+  </style>
+  <defs>
+    <radialGradient id="sky" cx="50%" cy="105%" r="104%">
+      <stop stop-color="#ffbe87"/>
+      <stop offset=".18" stop-color="#ae7592"/>
+      <stop offset=".42" stop-color="#51477b"/>
+      <stop offset=".7" stop-color="#242750"/>
+      <stop offset="1" stop-color="#080810"/>
+    </radialGradient>
+    <linearGradient id="lake" x2="0" y2="1">
+      <stop stop-color="#373863"/>
+      <stop offset=".35" stop-color="#1b2041"/>
+      <stop offset="1" stop-color="#0f0f1a"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#ffda99" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#ffbe86" stop-opacity="0"/>
+    </radialGradient>
+    <path id="star" d="M0-5Q.5-.5 4 0Q.5.5 0 5Q-.5.5-4 0Q-.5-.5 0-5" fill="#fff5df"/>
+    <g id="lamp">
+      <circle r="12" fill="url(#halo)"/>
+      <circle r="1.6" fill="#fff2b0"/>
+    </g>
+    <g id="glimmer">
+      <ellipse cy="9" rx="8" ry="38" fill="url(#halo)" opacity=".55"/>
+      <path d="M-5 2h10m-7 3h7m-12 3h9m-4 4h7m-8 5h4m-7 6h7m-2 7h3m-1 9h5m-10 10h3" stroke="#ffc37d" stroke-linecap="round"/>
+    </g>
+    <path id="block" d="M0 0v-17h9v-6l8-5 8 5v8h4v-4h14v-7h4v7h6v8h4v-10h18v6h6v-8l7-5 7 5v10h12v13Z"/>
+    <g id="windows" stroke="#ffc687" stroke-width="2" stroke-dasharray="2 4 1 4 2 9 2 3 2 12 2 3 2 6 1 5">
+      <path d="M0 0h98M12 5h61" opacity=".8"/>
+      <path d="M-3 10h97" opacity=".45"/>
+    </g>
+    <g id="quay">
+      <path d="M0 0v-8h24v-4h19v5h12v-9h29v8h27v-3h21v11Z" fill="#11142b"/>
+      <path d="M3-5h127" stroke="#ffa574" stroke-width="2" stroke-dasharray="2 3 3 7 2 4 2 11"/>
+      <use href="#lamp" x="30" y="-3"/><use href="#lamp" x="91" y="-3"/>
+    </g>
+    <linearGradient id="glass">
+      <stop stop-color="#161931"/><stop offset=".34" stop-color="#565584"/>
+      <stop offset=".6" stop-color="#363d69"/><stop offset="1" stop-color="#141932"/>
+    </linearGradient>
+    <g id="span">
+      <path d="M-55 0L-3-54 52 0M-44 0L-3-48 41 0M-33 0L-3-42 30 0M-22 0L-3-36 19 0M-11 0L-3-30 9 0" fill="none" stroke="#dedcf9" stroke-width=".95"/>
+      <path d="M-7 0l3-64h2L-1 0Z" fill="#d2d3f0"/>
+      <path d="M-2-64L1 0h-4Z" fill="#838aba"/>
+      <circle cx="-3" cy="-64" r="2" fill="#96eaff"/>
+      <circle cx="-3" cy="-64" r="6" fill="#99caff" opacity=".14"/>
+    </g>
+    <g id="pylons">
+      <use href="#span" transform="translate(-10) scale(1 .96)" opacity=".55"/>
+      <use href="#span"/>
+      <path d="M-18 0h22l-5 25h-12Z" fill="#11142b"/>
+      <path d="M-17 1l5 23" stroke="#b09b9a" stroke-width="2"/>
+    </g>
+    <path id="floor" d="M0 0q16-4 32 0" fill="none" stroke-width="3"/>
+    <path id="district" d="M0 0l25-3 32 2 44-6 28 3 35-5m-150 15 38-1 27 3 55-7 44 2m-140 10 54-2 34 3 27-4" fill="none" stroke-dasharray="1 3 2 5 1 4 1 2 2 7 1 2 3 4 2 6" stroke-width="1.6"/>
+  </defs>
+
+  <path fill="#080810" d="M0 0h1440v260H0z"/>
+  <rect width="1440" height="260" fill="url(#sky)"/>
+  <!-- A few bright stars among fainter pinpoints. -->
+  <g stroke="#e0e5ff" stroke-linecap="round" fill="none">
+    <path stroke-width="1.4" opacity=".7" d="M58 93h0M129 130h0M208 52h0M294 106h0M326 87h0M437 121h0M456 65h0M494 138h0M522 93h0M564 49h0M587 104h0M624 144h0M651 74h0M672 94h0M720 44h0M754 107h0M825 124h0M868 75h0M912 115h0M968 59h0M1017 97h0M1098 76h0M1134 124h0M1249 99h0M1327 61h0M1400 112h0"/>
+    <path stroke-width="2.4" opacity=".85" d="M88 59h0M245 111h0M376 124h0M417 91h0M550 135h0M608 81h0M637 97h0M697 57h0M739 140h0M803 56h0M862 115h0M973 144h0M1058 67h0M1198 113h0M1377 88h0"/>
+  </g>
+  <path stroke="#b3bbfa" stroke-width="1.2" stroke-linecap="round" opacity=".52" d="M106 115h0M164 95h0M221 77h0M279 141h0M402 58h0M446 140h0M525 65h0M554 87h0M597 151h0M608 123h0M613 69h0M623 77h0M650 115h0M655 48h0M688 108h0M706 82h0M730 126h0M774 151h0M832 72h0M839 113h0M854 100h0M873 132h0M906 90h0M989 102h0M1021 120h0M1097 142h0M1127 64h0M1156 92h0M1274 56h0M1369 112h0"/>
+  <use href="#star" x="181" y="77"/><use href="#star" x="360" y="64"/>
+  <use href="#star" x="599" y="67"/><use href="#star" x="713" y="103"/>
+  <use href="#star" x="935" y="86"/><use href="#star" x="1160" y="61"/>
+  <circle cx="788" cy="90" r="52" fill="url(#halo)" opacity=".45"/>
+  <path fill="#fff3cd" d="M790 76a14 14 0 1 0 12 21 15 15 0 0 1-12-21Z"/>
+
+  <!-- Hills and distant lights seen from the lake. -->
+  <path fill="#47436c" d="M0 135Q92 136 193 169T386 185Q445 181 513 205T652 218Q774 193 864 209T1036 182Q1100 167 1192 179T1440 125V260H0Z"/>
+  <path fill="#303259" d="M0 147Q77 169 152 165T319 197Q399 219 474 207T626 230L806 226Q965 189 1037 199T1196 189Q1280 151 1340 161T1440 147V260H0Z"/>
+  <path fill="none" stroke="#ffce91" stroke-width="1.6" stroke-dasharray="2 6 1 4 3 15 2 9 1 5 1 11" d="M0 178Q116 176 235 198T446 215M118 192Q220 201 326 226M846 235Q921 205 998 211T1172 207Q1280 172 1440 178M1231 203L1410 189"/>
+  <path fill="#202344" d="M0 190Q117 193 249 221T490 231L755 242Q922 221 1034 225T1210 213Q1320 182 1440 196V260H0Z"/>
+  <!-- Clusters follow the slopes rather than a continuous string of lights. -->
+  <g stroke="#ffc98a">
+    <use href="#district" transform="translate(48 201) rotate(6)"/>
+    <use href="#district" transform="translate(243 212) rotate(5) scale(.8)"/>
+    <use href="#district" transform="translate(417 217) scale(.74)"/>
+    <use href="#district" transform="translate(855 217) rotate(-4) scale(.8)"/>
+    <use href="#district" transform="translate(1060 208) rotate(-4)"/>
+    <use href="#district" transform="translate(1230 194) rotate(-5)"/>
+  </g>
+  <g stroke="#ffc376" stroke-width="2.6" stroke-linecap="round" opacity=".9">
+    <path d="M151 209h0M164 208h0M201 211h0M286 223h0M301 218h0M382 231h0M465 217h0M496 221h0M520 213h0M950 219h0M976 213h0M1011 211h0M1081 211h0M1165 199h0M1192 207h0M1241 196h0M1282 189h0M1294 186h0M1317 180h0"/>
+  </g>
+  <g stroke="#ffedd0" opacity=".76">
+    <use href="#district" transform="translate(113 182) rotate(11) scale(.64)"/>
+    <use href="#district" transform="translate(313 200) rotate(3) scale(.55)"/>
+    <use href="#district" transform="translate(477 208) rotate(4) scale(.65)"/>
+    <use href="#district" transform="translate(954 198) scale(.64)"/>
+    <use href="#district" transform="translate(1176 197) rotate(-9) scale(.57)"/>
+    <use href="#district" transform="translate(1306 173) rotate(-8) scale(.63)"/>
+  </g>
+  <g fill="#191c38">
+    <use href="#block" x="238" y="259"/><use href="#block" x="345" y="251"/>
+    <use href="#block" x="452" y="255"/><use href="#block" x="559" y="250"/>
+    <use href="#block" x="666" y="254"/><use href="#block" x="773" y="248"/>
+    <use href="#block" x="880" y="257"/><use href="#block" x="987" y="251"/>
+    <use href="#block" x="1094" y="259"/>
+  </g>
+  <use href="#windows" x="307" y="239"/><use href="#windows" x="460" y="241"/>
+  <use href="#windows" x="564" y="237"/><use href="#windows" x="705" y="240"/>
+  <use href="#windows" x="868" y="236"/><use href="#windows" x="995" y="239"/>
+
+  <!-- Compressed west shore of Munksjön. -->
+  <g transform="translate(550 151)">
+    <path d="M0 0q16-5 32 0v96H0Z" fill="url(#glass)"/>
+    <ellipse cx="16" rx="16" ry="2.6" fill="#8988ab"/>
+    <path d="M6-2v-4h18v4" fill="#323357"/>
+    <g stroke="#ffc781">
+      <use href="#floor" y="6" stroke-dasharray="4 2 9 1 11"/>
+      <use href="#floor" y="12" stroke-dasharray="2 8 7 4 6"/>
+      <use href="#floor" y="18" stroke-dasharray="8 3 2 5 1 8"/>
+      <use href="#floor" y="24" stroke-dasharray="1 10 9 2 3"/>
+      <use href="#floor" y="30" stroke-dasharray="6 8 3 9 2"/>
+      <use href="#floor" y="36" stroke-dasharray="4 2 8 12"/>
+      <use href="#floor" y="42" stroke-dasharray="3 7 2 5 8"/>
+      <use href="#floor" y="48" stroke-dasharray="9 3 2 2"/>
+      <use href="#floor" y="54" stroke-dasharray="3 12 6 3"/>
+      <use href="#floor" y="60" stroke-dasharray="5 6 1 6 3"/>
+      <use href="#floor" y="66" stroke-dasharray="8 7 7 6"/>
+      <use href="#floor" y="72" stroke-dasharray="2 1 9 3 11"/>
+      <use href="#floor" y="78" stroke-dasharray="2 8 7 4 6"/>
+    </g>
+    <path d="M2 0v86M5 0v86M9 0v86M14 0v86M19 0v86M24 0v86M28 0v86M31 0v86" stroke="#181932" opacity=".76"/>
+  </g>
+  <use href="#district" transform="translate(776 215) scale(.43)" stroke="#ffda9d"/>
+  <use href="#windows" transform="translate(780 232) scale(.68)"/>
+  <!-- Science Park Towers: overlapping volumes, recessed windows and vertical fins. -->
+  <g transform="translate(861 247)">
+    <path fill="#343250" d="M-11 0v-52l14-4 18 2V0Z"/>
+    <path fill="#565271" d="M-11-52l14-4v56h-14Z"/>
+    <path fill="#292a48" d="M49 0v-65l17-4 16 4V0Z"/>
+    <path fill="#595572" d="M49-65l17-4V0H49Z"/>
+    <path fill="#272942" d="M6 0v-88l19-5 17 4V0Z"/>
+    <path fill="#53516c" d="M6-88l19-5V0H6Z"/>
+    <path fill="#3c3b59" d="M30 0v-72l18-5 14 4V0Z"/>
+    <path fill="#67617e" d="M30-72l18-5V0H30Z"/>
+    <g fill="none" stroke="#1b203e" stroke-width="3.6" stroke-dasharray="3.5 3.4">
+      <path d="M-8-50v42M-3-51v43M2-52v44M10-85v77M15-86v78M20-87v79M27-88v80M33-86v10M38-85v8"/>
+      <path d="M34-69v61M39-70v62M44-71v63M51-72v64M56-71v63M64-65v57M69-65v57M74-64v56M79-63v55"/>
+    </g>
+    <g fill="none" stroke="#f8c58e" stroke-width="3.2" stroke-dasharray="3.5 3.4">
+      <path d="M-8-43v4M-3-51v10M2-38v11M10-85v4M15-86v11M20-87v4M27-88v4M33-86v4M38-85v4"/>
+      <path d="M10-64v11M15-65v4M20-73v4M27-53v11M10-37v4M20-46v11M15-31v4M34-62v4M39-63v4M44-71v11M51-72v4M56-71v4M39-42v11M44-43v4M56-50v4M64-44v4M69-58v4M74-57v4M79-42v11"/>
+    </g>
+    <path fill="none" stroke="#9e8c93" d="M6-88l19-5 17 4M30-72l18-5 14 4M49-77v58M25-93v72"/>
+    <path fill="#171c35" d="M-13 0v-18l62-5 35 4V0Z"/>
+    <path stroke="#ffca8a" stroke-width="5" stroke-dasharray="3 2 6 3 2 4" d="M-9-13l58-5 31 4"/>
+  </g>
+  <path fill="#11142b" d="M0 241L249 250 621 247 934 251 1440 239V262H0Z"/>
+  <g>
+    <use opacity=".55" href="#quay" x="0" y="258"/><use href="#quay" x="132" y="256"/>
+    <use opacity=".45" href="#quay" x="264" y="259"/><use opacity=".68" href="#quay" x="396" y="257"/>
+    <use href="#quay" x="528" y="260"/><use opacity=".86" href="#quay" x="660" y="258"/>
+    <use href="#quay" x="792" y="260"/><use opacity=".55" href="#quay" x="924" y="257"/>
+    <use href="#quay" x="1056" y="260"/><use opacity=".72" href="#quay" x="1188" y="256"/>
+    <use opacity=".5" href="#quay" x="1320" y="259"/>
+  </g>
+  <path fill="#10132a" d="M0 235l94 7 28 10 92 3 19 5H0Z M1440 228l-51 9-54 12-73 2-36 9h214Z"/>
+  <path fill="url(#lake)" d="M0 260h1440v120H0z"/>
+  <path stroke="#f6bc90" opacity=".6" stroke-dasharray="45 18 2 4 97 39 15 3" d="M0 260h1440"/>
+  <g class="reflections" opacity=".8">
+    <use href="#glimmer" transform="translate(162 260) scale(1 .5)"/>
+    <use href="#glimmer" transform="translate(355 260) scale(1 .8)"/>
+    <use href="#glimmer" transform="translate(426 260) scale(1 .4)"/>
+    <use href="#glimmer" transform="translate(558 260) scale(1.3 .8)"/>
+    <use href="#glimmer" transform="translate(619 260) scale(1 .5)"/>
+    <use href="#glimmer" transform="translate(690 260) scale(1.6 1.4)"/>
+    <use href="#glimmer" transform="translate(751 260) scale(1 .6)"/>
+    <use href="#glimmer" transform="translate(822 260) scale(1.2 1)"/>
+    <use href="#glimmer" transform="translate(883 260) scale(1 .4)"/>
+    <use href="#glimmer" transform="translate(1015 260) scale(1.5 .9)"/>
+    <use href="#glimmer" transform="translate(1147 260) scale(1 .5)"/>
+    <use href="#glimmer" transform="translate(1218 260) scale(1 .8)"/>
+  </g>
+  <!-- Two pairs of pylons and the lit bridge deck in the foreground. -->
+  <g transform="translate(0 249) skewY(-1)">
+    <use href="#pylons" x="643"/>
+    <use href="#pylons" transform="translate(738) scale(.86)"/>
+    <path d="M324 16Q445-2 579-2H788Q905 3 1020 28v4Q905 10 788 4H579Q445 4 324 21Z" fill="#10132a"/>
+    <path d="M324 16Q445-2 579-2H788Q905 3 1020 28" fill="none" stroke="#ffd19e" stroke-width="2"/>
+    <path d="M379 6Q489-8 579-6H788Q905-1 996 19" fill="none" stroke="#ffefbf" stroke-width="2" stroke-dasharray="2 16"/>
+  </g>
+  <path stroke="#818dcb" opacity=".65" stroke-linecap="round" d="M624 264h20m-14 3h7m-13 4h13m-8 5h4m-6 7h12m-5 8h4m-8 8h4m-10 10h6M723 262h17m-14 4h10m-13 5h8m-4 5h10m-7 6h3m-9 8h6m-2 9h3"/>
+  <path stroke="#959ad5" opacity=".38" stroke-linecap="round" d="M82 284h98m26 0h36m30-13h58m-42 28h143m-92 7h31m114-29h63m28 11h29m34-15h39m-94 45h63m8 0h24m-12-16h38m20-22h77m-50 13h33m-8 24h59m22-44h103m37 18h15m17 0h64m55-19h32m-10 33h92m47-28h110"/>
+</svg>
