@@ -161,24 +161,28 @@
     <path fill="#171c35" d="M-13 0v-18l62-5 35 4V0Z"/>
     <path stroke="#ffca8a" stroke-width="5" stroke-dasharray="3 2 6 3 2 4" d="M-9-13l58-5 31 4"/>
   </g>
-  <!-- JTH: deep brick returns, stepped glazing and a projecting entrance canopy. -->
-  <g transform="translate(768 240)">
-    <path fill="#713f48" d="M0 0v-38l19-4 23-5 47 4V0Z"/>
-    <path fill="#40283d" d="M89-43l14 7V0H89Z"/>
-    <path fill="#955750" d="M42-47l47 4v4l-47-4Z"/>
-    <g transform="translate(45 -40) skewY(5)">
-      <path stroke="#171e34" stroke-width="6" d="M0 2h41M0 12h41M0 22h41M0 32h41"/>
-      <path stroke="#ffca86" stroke-width="4" stroke-dasharray="4 2 4 8 4 2 4 2 4 2" d="M1 2h39M7 12h33M1 22h39M13 32h26"/>
-      <path stroke="#bd7160" d="M-1 6h43M-1 16h43M-1 26h43"/>
-    </g>
-    <path fill="#1e243b" d="M7 0v-50l34 4V0Z"/>
-    <path fill="#819fc0" d="M9-48l30 4v35L9-6Z"/>
-    <path fill="#445579" d="M9-48l30 4v6L9-14ZM9-10l30-23v24Z"/>
-    <path fill="#ffc47d" d="M9-30l30 1v5H9ZM9-17l30-1v9L9-6Z"/>
-    <path stroke="#222e49" stroke-width="1.3" d="M13-48v40M18-47v39M23-46v38M28-46v38M33-45v37M38-44v36M9-42l30 3M9-36l30 2M9-30l30 1M9-24h30M9-17l30-1"/>
-    <path fill="#181c36" d="M2-14l34-2 11 3-37 3Z"/>
-    <path stroke="#e1be94" d="M2-14l34-2 11 3"/>
-    <path fill="#c47b62" d="M3-40l4-1v30H3ZM40-47l3-1v35h-3Z"/>
+  <!-- Campus from Munksjön: the yellow JTH wing and its pale neighbour. -->
+  <g transform="translate(758 194)">
+    <path fill="#9c99af" d="M66 2h30l20 6v43H66Z"/>
+    <path fill="#656783" d="M96 2l20 6v43H96Z"/>
+    <path fill="#262b46" d="M67-1h30l20 6v4L96 3H67Z"/>
+    <path stroke="#303454" stroke-width="5" stroke-dasharray="3 3" d="M81 8h15M81 17h15M81 26h15M81 35h15"/>
+    <path stroke="#272b47" stroke-width="3" stroke-dasharray="5 4" d="M100 6v35M106 8v33M112 10v31"/>
+    <path stroke="#ffe0a6" stroke-width="3" d="M94.5 14.5v5M82.5 23.5v5M106 17v5M100 33v5"/>
+
+    <path fill="#aa713e" d="M0 5L19 0v52H0Z"/>
+    <path fill="#d5a74a" d="M19 0h54v52H19Z"/>
+    <path fill="#ebbf60" d="M19 0h4v52h-4ZM68 0h5v52h-5Z"/>
+    <path fill="#303049" d="M-1 4l20-6h55v3H19L-1 7Z"/>
+    <path fill="#46445f" d="M22-2v-5h13v5M57-2v-4h10v4"/>
+    <path stroke="#322e46" stroke-width="3" stroke-dasharray="5 4" d="M4 10v35M10 8v35M16 6v35"/>
+    <path stroke="#292c43" stroke-width="5.6" stroke-dasharray="3 3" d="M24 7h39M24 16h39M24 25h39M24 34h39M24 43h39"/>
+    <path stroke="#fff0b7" stroke-width="3" d="M10 17v5M16 6v5M25.5 13v5M31.5 22v5M43.5 4v5M49.5 31v5M55.5 22v5M61.5 13v5"/>
+    <path fill="#303650" d="M35 2h6v45h-6Z"/>
+    <path stroke="#888cac" stroke-width="5" stroke-dasharray="1 3.5" d="M38 3v42"/>
+    <path fill="#242b48" d="M73 3h7v43h-7Z"/>
+    <path stroke="#727797" stroke-width="6" stroke-dasharray="1 3.5" d="M76.5 4v41"/>
+    <path fill="#171c37" opacity=".72" d="M0 43h116v9H0Z"/>
   </g>
   <path fill="#11142b" d="M0 241L249 250 621 247 934 251 1440 239V262H0Z"/>
   <g>
