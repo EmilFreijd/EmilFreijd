@@ -139,6 +139,8 @@
     </g>
     <path d="M2 0v86M5 0v86M9 0v86M14 0v86M19 0v86M24 0v86M28 0v86M31 0v86" stroke="#181932" opacity=".76"/>
   </g>
+  <use href="#district" transform="translate(776 215) scale(.43)" stroke="#ffda9d"/>
+  <use href="#windows" transform="translate(780 232) scale(.68)"/>
   <!-- Science Park Towers: overlapping volumes, recessed windows and vertical fins. -->
   <g transform="translate(861 247)">
     <path fill="#343250" d="M-11 0v-52l14-4 18 2V0Z"/>
@@ -160,29 +162,6 @@
     <path fill="none" stroke="#9e8c93" d="M6-88l19-5 17 4M30-72l18-5 14 4M49-77v58M25-93v72"/>
     <path fill="#171c35" d="M-13 0v-18l62-5 35 4V0Z"/>
     <path stroke="#ffca8a" stroke-width="5" stroke-dasharray="3 2 6 3 2 4" d="M-9-13l58-5 31 4"/>
-  </g>
-  <!-- Campus from Munksjön: the yellow JTH wing and its pale neighbour. -->
-  <g transform="translate(758 194)">
-    <path fill="#9c99af" d="M66 2h30l20 6v43H66Z"/>
-    <path fill="#656783" d="M96 2l20 6v43H96Z"/>
-    <path fill="#262b46" d="M67-1h30l20 6v4L96 3H67Z"/>
-    <path stroke="#303454" stroke-width="5" stroke-dasharray="3 3" d="M81 8h15M81 17h15M81 26h15M81 35h15"/>
-    <path stroke="#272b47" stroke-width="3" stroke-dasharray="5 4" d="M100 6v35M106 8v33M112 10v31"/>
-    <path stroke="#ffe0a6" stroke-width="3" d="M94.5 14.5v5M82.5 23.5v5M106 17v5M100 33v5"/>
-
-    <path fill="#aa713e" d="M0 5L19 0v52H0Z"/>
-    <path fill="#d5a74a" d="M19 0h54v52H19Z"/>
-    <path fill="#ebbf60" d="M19 0h4v52h-4ZM68 0h5v52h-5Z"/>
-    <path fill="#303049" d="M-1 4l20-6h55v3H19L-1 7Z"/>
-    <path fill="#46445f" d="M22-2v-5h13v5M57-2v-4h10v4"/>
-    <path stroke="#322e46" stroke-width="3" stroke-dasharray="5 4" d="M4 10v35M10 8v35M16 6v35"/>
-    <path stroke="#292c43" stroke-width="5.6" stroke-dasharray="3 3" d="M24 7h39M24 16h39M24 25h39M24 34h39M24 43h39"/>
-    <path stroke="#fff0b7" stroke-width="3" d="M10 17v5M16 6v5M25.5 13v5M31.5 22v5M43.5 4v5M49.5 31v5M55.5 22v5M61.5 13v5"/>
-    <path fill="#303650" d="M35 2h6v45h-6Z"/>
-    <path stroke="#888cac" stroke-width="5" stroke-dasharray="1 3.5" d="M38 3v42"/>
-    <path fill="#242b48" d="M73 3h7v43h-7Z"/>
-    <path stroke="#727797" stroke-width="6" stroke-dasharray="1 3.5" d="M76.5 4v41"/>
-    <path fill="#171c37" opacity=".72" d="M0 43h116v9H0Z"/>
   </g>
   <path fill="#11142b" d="M0 241L249 250 621 247 934 251 1440 239V262H0Z"/>
   <g>
